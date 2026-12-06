@@ -4,7 +4,7 @@ I build machine learning models for ship design. I have a BSc in Naval Architect
 
 ## Projects
 
-**[makehull-core](https://github.com/islamfahad312-dotcom/makehull-core)**: differentiable ship hydrostatics, hull graphs and resistance estimation in PyTorch, tested against published Series 60 and Holtrop–Mennen data. It is the public part of MakeHull, my research on generating ship hulls with a graph-based conditional VAE. The generative model will stay private until the paper is published.
+**[MakeHull: GNN-CVAE for ship hull generation](https://github.com/islamfahad312-dotcom/makehull-core)**: a graph-based conditional variational autoencoder that generates new ship hulls from length, breadth, draft, displacement and LCB. The public repository has the hull graph, message-passing layers, hydrostatics and resistance code in PyTorch. The full generative model will stay private until the paper is published.
 
 **Hull optimisation (undergraduate thesis)**: a genetic algorithm that designs hulls under geometric constraints, with a Gaussian process surrogate chosen from 17 models. Code not public yet.
 
